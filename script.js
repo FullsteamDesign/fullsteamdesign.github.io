@@ -166,7 +166,7 @@
     log:       { image: IMAGES.log,       w: 1827, h: 389, ref: 387, body: [115, 1703] },
     empty:     { image: IMAGES.empty,     w: 1827, h: 361, ref: 359, body: [115, 1701] },
     passenger: { image: IMAGES.passenger, w: 1995, h: 686, ref: 644, body: [97, 1732] },
-    caboose:   { image: IMAGES.caboose,   w: 1822, h: 926, ref: 875, body: [257, 1574] },
+    caboose:   { image: IMAGES.caboose,   w: 1822, h: 926, ref: 895, body: [257, 1574] },
     webcar:    { image: IMAGES.webcar,    w: 1822, h: 732, ref: 730, body: [110, 1696],
                  panel: { x: 323, y: 95, w: 1160, h: 515 } },
   };
