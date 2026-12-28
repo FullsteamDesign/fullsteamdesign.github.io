@@ -7,7 +7,7 @@
   height: 20px; border: 0; box-shadow: none;
   background: radial-gradient(circle, var(--red-dark) 2.2px, transparent 2.8px) 0 1px / 20px 18px repeat-x, var(--red);
 }
-#how-it-works .platform__canopy { border-bottom: 2px solid var(--rail-line); height: 22px; }
+#how-it-works .platform__canopy { height: 20px; }   /* no pale line, so the poles meet the red */
 #how-it-works .platform__edge   { border-top: 2px solid var(--rail-line);    height: 22px; }
 #how-it-works .platform__canopy::after { display: none; }
 
@@ -45,4 +45,9 @@
   #how-it-works .board__meta,
   #how-it-works .board__plat,
   #how-it-works .board__clock { font-size: 1rem; }
+}
+
+/* Dark backing behind the ballast at the bottom of the hero, so the sky can't show through */
+#top .hero__land {
+  background: linear-gradient(#3a2c22, #3a2c22) 0 100% / 100% 3.8% no-repeat;
 }
