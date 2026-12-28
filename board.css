@@ -51,3 +51,8 @@
 #top .hero__land {
   background: linear-gradient(#3a2c22, #3a2c22) 0 100% / 100% 3.8% no-repeat;
 }
+
+/* Extra sky so the hero buttons clear the mountains (desktop). Raise 5vw for more room. */
+@media (min-width: 900px) {
+  #top .hero__content { margin-bottom: 5vw; }
+}
