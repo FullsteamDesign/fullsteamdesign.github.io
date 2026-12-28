@@ -1,0 +1,48 @@
+/* Station timetable section. Load AFTER fullsteam-update.css. */
+#how-it-works { --red: #bb533f; --red-dark: #6e2b20; --rail-line: #eceae6; }
+
+/* Top border: same studded red strip as the bottom one (replaces blocks, thin line, fading posts) */
+#how-it-works .platform__canopy,
+#how-it-works .platform__edge {
+  height: 20px; border: 0; box-shadow: none;
+  background: radial-gradient(circle, var(--red-dark) 2.2px, transparent 2.8px) 0 1px / 20px 18px repeat-x, var(--red);
+}
+#how-it-works .platform__canopy { border-bottom: 2px solid var(--rail-line); height: 22px; }
+#how-it-works .platform__edge   { border-top: 2px solid var(--rail-line);    height: 22px; }
+#how-it-works .platform__canopy::after { display: none; }
+
+/* Black hanging poles. They run up behind the top border, so there is never a gap. */
+#how-it-works .platform__inner { padding-top: 100px; }
+#how-it-works .board::before,
+#how-it-works .board::after {
+  content: ""; display: block; position: absolute;
+  top: -130px; height: 130px; width: 16px; background: #0b0b0d;
+}
+#how-it-works .board::before { left: 14%; right: auto; }
+#how-it-works .board::after  { right: 14%; left: auto; }
+
+/* Bigger board and text */
+#how-it-works .board { max-width: 1160px; }
+#how-it-works .board__bar { padding: 22px 30px; }
+#how-it-works .board__title { font-size: clamp(1.1rem, 2.4vw, 1.65rem); }
+#how-it-works .board__meta,
+#how-it-works .board__plat,
+#how-it-works .board__clock { font-size: 1.2rem; }
+#how-it-works .board__cols { font-size: .95rem; padding-block: 12px; }
+#how-it-works .row { padding-block: 32px; }
+#how-it-works .row h3 { font-size: 1.6rem; }
+#how-it-works .row p { font-size: 1.2rem; line-height: 1.55; }
+#how-it-works .badge { font-size: 1.2rem; }
+#how-it-works .status { font-size: 1.1rem; }
+
+@media (min-width: 721px) {
+  #how-it-works .board__cols,
+  #how-it-works .row { grid-template-columns: 150px 1fr 200px; gap: 28px; padding-inline: 30px; }
+}
+@media (max-width: 720px) {
+  #how-it-works .row h3 { font-size: 1.3rem; }
+  #how-it-works .row p { font-size: 1.08rem; }
+  #how-it-works .board__meta,
+  #how-it-works .board__plat,
+  #how-it-works .board__clock { font-size: 1rem; }
+}
